@@ -46,6 +46,7 @@ newPRWelcomeComment: >
   something, just leave us a comment.
 
   Next steps:
+      continue-on-error: true
 
     * A maintainer will triage and assign priority to this PR, commenting on
       any missing things and potentially assigning a reviewer for high
